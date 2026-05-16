@@ -1,0 +1,59 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #0f172a;
+  color: white;
+}
+
+.container {
+  display: flex;
+  min-height: 100vh;
+}
+
+.sidebar {
+  width: 240px;
+  background: #111827;
+  padding: 20px;
+}
+
+.sidebar h2 {
+  color: #22c55e;
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+}
+
+.sidebar li {
+  margin: 16px 0;
+}
+
+.content {
+  flex: 1;
+  padding: 40px;
+}
+
+.tickets {
+  display: grid;
+  gap: 20px;
+  margin-top: 30px;
+}
+
+.ticket {
+  padding: 20px;
+  border-radius: 12px;
+  background: #1e293b;
+}
+
+.open {
+  border-left: 6px solid #ef4444;
+}
+
+.progress {
+  border-left: 6px solid #f59e0b;
+}
+
+.closed {
+  border-left: 6px solid #22c55e;
+}
